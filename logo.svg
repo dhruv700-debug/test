@@ -1,0 +1,17 @@
+<svg width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <circle cx="70" cy="70" r="65" fill="#e8f5e9" stroke="#1b5e20" stroke-width="3"/>
+
+  <!-- Letter E -->
+  <text x="35" y="80" font-size="45" font-family="Arial" fill="#2e7d32" font-weight="bold">E</text>
+
+  <!-- Letter B -->
+  <text x="70" y="80" font-size="45" font-family="Arial" fill="#388e3c" font-weight="bold">B</text>
+
+  <!-- Leaf -->
+  <path d="M70 25 C90 10, 110 40, 75 50 
+           C55 40, 55 20, 70 25 Z"
+        fill="#4caf50"/>
+
+</svg>
